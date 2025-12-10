@@ -1,13 +1,80 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <title>AgGrid</title>
-  <base href="/">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
-</head>
-<body>
-  <app-root></app-root>
-</body>
+  <head>
+    <title>Angular Example - Theming Colors - Color Customisation</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style media="only screen">
+      :root,
+      body,
+      my-app {
+        height: 100%;
+        width: 100%;
+        margin: 0;
+        box-sizing: border-box;
+        -webkit-overflow-scrolling: touch;
+      }
+
+      html {
+        position: absolute;
+        top: 0;
+        left: 0;
+        padding: 0;
+        overflow: auto;
+        font-family: -apple-system, "system-ui", "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+          "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+          "Noto Color Emoji";
+      }
+
+      body {
+        padding: 16px;
+        overflow: auto;
+        background-color: transparent;
+      }
+
+      /* Hide codesandbox highlighter */
+      body > #highlighter {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <app-root></app-root>
+    <script>
+      document.write('<base href="' + document.location + '" />');
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/core-js-bundle@3.6.5/minified.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/zone.js@0.14.3/bundles/zone.umd.min.js"></script>
+    <script>
+      var appLocation = "";
+      var boilerplatePath = "";
+      var startFile = "main.ts";
+      var systemJsMap = {
+        "@ag-grid-community/styles":
+          "https://cdn.jsdelivr.net/npm/@ag-grid-community/styles@34.3.1",
+        "ag-grid-angular":
+          "https://cdn.jsdelivr.net/npm/ag-grid-angular@34.3.1/",
+        "ag-grid-community":
+          "https://cdn.jsdelivr.net/npm/ag-grid-community@34.3.1",
+        "ag-grid-enterprise":
+          "https://cdn.jsdelivr.net/npm/ag-grid-enterprise@34.3.1/",
+      };
+      var systemJsPaths = {
+        "@ag-grid-community/locale":
+          "https://cdn.jsdelivr.net/npm/@ag-grid-community/locale@34.3.1/dist/package/main.cjs.js",
+        "ag-charts-community":
+          "https://cdn.jsdelivr.net/npm/ag-charts-community@12.3.1/",
+        "ag-charts-core": "https://cdn.jsdelivr.net/npm/ag-charts-core@12.3.1/",
+        "ag-charts-types":
+          "https://cdn.jsdelivr.net/npm/ag-charts-types@12.3.1/",
+      };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/systemjs@0.21.6/dist/system.js"></script>
+  </body>
 </html>
